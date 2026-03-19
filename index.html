@@ -4,11 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Via Humairo | Web Developer Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap"
-    rel="stylesheet"
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     />
     <link rel="stylesheet" href="style.css" />
 </head>
@@ -186,7 +184,7 @@
             </div>
             <h3>Proyek Flowchart, DFD dan ERD Sistem Informasi</h3>
             <p>
-                Memimpin tim merancang & mengimplementasi sistem Flowchart, DFD, ERD dalam mata
+                Merancang & mengimplementasi sistem Flowchart, DFD, ERD dalam mata
                 kuliah Sistem Informasi Manajemen UMSU.
             </p>
             </div>
@@ -196,24 +194,29 @@
     </section>
 
     <!-- ── CONTACT ── -->
-    <section id="contact" class="contact">
-    <div class="container">
-        <h2 class="section-title">
-        Contact
-        <span class="highlight">Me</span>
-        </h2>
-        <p class="section-sub">Punya ide atau proyek? Ayo ngobrol!</p>
-
-        <form class="contact-form" onsubmit="handleSubmit(event)">
-        <div class="form-row">
-            <input type="text" placeholder="Nama Lengkap" required />
-            <input type="email" placeholder="Email" required />
+    <section class="contact-container">
+    <div class="contact-content">
+        <div class="contact-text">
+            <h2>Mari Berdiskusi!</h2>
+            <p>Punya proyek impian? Mari kita wujudkan bersama.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
         </div>
-        <input type="text" placeholder="Subjek" />
-        <textarea placeholder="Tulis pesan kamu..." required></textarea>
-        <button type="submit">Kirim Pesan &#8594;</button>
-        <p class="form-success" id="form-msg"></p>
+
+        <form class="glass-form">
+            <div class="input-row">
+                <input type="text" placeholder="Nama Lengkap" required>
+                <input type="email" placeholder="Email Anda" required>
+            </div>
+            <input type="text" placeholder="Subjek Pesan">
+            <textarea placeholder="Tulis pesan detail di sini..." rows="6"></textarea>
+            <button type="submit" class="btn-glow">Kirim Pesan Sekarang</button>
         </form>
+    </div>
+</section>
 
         <!-- Social Media -->
         <div class="social-links">
